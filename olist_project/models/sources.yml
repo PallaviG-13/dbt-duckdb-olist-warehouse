@@ -1,0 +1,33 @@
+version: 2
+
+sources:
+  - name: olist_raw
+    schema: main
+    description: "Raw Brazilian E-commerce data from CSV files"
+    tables:
+      - name: customers
+        description: "Customer demographics"
+        meta:
+          external_location: "data/olist_customers_dataset.csv"
+      - name: orders
+        description: "Main orders table"
+        meta:
+          external_location: "data/olist_orders_dataset.csv"
+          columns:
+          - name: order_id
+            description: "The primary key for this table"
+            tests:
+              - unique
+              - not_null
+      - name: order_items
+        description: "Line items for each order"
+        meta:
+          external_location: "data/olist_order_items_dataset.csv"
+      - name: products
+        description: "Product details"
+        meta:
+          external_location: "data/olist_products_dataset.csv"
+      - name: payments
+        description: "Transaction payment details"
+        meta:
+          external_location: "data/olist_order_payments_dataset.csv"

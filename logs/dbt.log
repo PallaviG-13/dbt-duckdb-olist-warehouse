@@ -1,0 +1,131 @@
+[0m17:36:43.013628 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001F484D8E930>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001F484D8E600>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001F4853FA060>]}
+
+
+============================== 17:36:43.021646 | 9db1717a-b343-494f-b10e-68d1c7a7437c ==============================
+[0m17:36:43.021646 [info ] [MainThread]: Running with dbt=1.11.8
+[0m17:36:43.029640 [debug] [MainThread]: running dbt with arguments {'static_parser': 'True', 'no_print': 'None', 'version_check': 'True', 'target_path': 'None', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'printer_width': '80', 'write_json': 'True', 'introspect': 'True', 'log_cache_events': 'False', 'empty': 'None', 'cache_selected_only': 'False', 'fail_fast': 'False', 'debug': 'False', 'log_format': 'default', 'partial_parse': 'True', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'profiles_dir': 'C:\\Users\\Prathibha\\.dbt', 'invocation_command': 'dbt init olist_project', 'indirect_selection': 'eager', 'use_colors': 'True', 'use_experimental_parser': 'False', 'log_path': 'logs'}
+[0m17:36:43.082952 [info ] [MainThread]: Creating dbt configuration folder at C:\Users\Prathibha\.dbt
+[0m17:36:43.087480 [debug] [MainThread]: Starter project path: C:\Users\Prathibha\AppData\Roaming\Python\Python312\site-packages\dbt\include\starter_project
+[0m17:36:43.277338 [info ] [MainThread]: 
+Your new dbt project "olist_project" was created!
+
+For more information on how to configure the profiles.yml file,
+please consult the dbt documentation here:
+
+  https://docs.getdbt.com/docs/configure-your-profile
+
+One more thing:
+
+Need help? Don't hesitate to reach out to us via GitHub issues or on Slack:
+
+  https://community.getdbt.com/
+
+Happy modeling!
+
+[0m17:36:43.366521 [info ] [MainThread]: Setting up your profile.
+[0m17:37:44.911626 [info ] [MainThread]: Profile olist_project written to C:\Users\Prathibha\.dbt\profiles.yml using target's sample configuration. Once updated, you'll be able to start developing with dbt.
+[0m17:37:44.927238 [debug] [MainThread]: Command `dbt init` succeeded at 17:37:44.927238 after 62.45 seconds
+[0m17:37:44.927238 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001F486CA3FE0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001F482714C50>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001F484E420F0>]}
+[0m17:37:44.927238 [debug] [MainThread]: Flushing usage events
+[0m17:37:47.322615 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m20:28:15.534232 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001EB41160680>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001EB40E84B60>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001EB40E84C20>]}
+
+
+============================== 20:28:15.550229 | a5b457c6-f47f-4052-8987-9982963971ad ==============================
+[0m20:28:15.550229 [info ] [MainThread]: Running with dbt=1.11.8
+[0m20:28:15.558228 [debug] [MainThread]: running dbt with arguments {'static_parser': 'True', 'no_print': 'None', 'version_check': 'True', 'target_path': 'None', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'printer_width': '80', 'write_json': 'True', 'introspect': 'True', 'log_cache_events': 'False', 'empty': 'None', 'cache_selected_only': 'False', 'fail_fast': 'False', 'debug': 'False', 'log_format': 'default', 'partial_parse': 'True', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'profiles_dir': 'C:\\Users\\Prathibha\\.dbt', 'use_colors': 'True', 'indirect_selection': 'eager', 'invocation_command': 'dbt debug', 'use_experimental_parser': 'False', 'log_path': 'logs'}
+[0m20:28:15.626230 [info ] [MainThread]: dbt version: 1.11.8
+[0m20:28:15.627231 [info ] [MainThread]: python version: 3.12.4
+[0m20:28:15.628234 [info ] [MainThread]: python path: C:\Users\Prathibha\OneDrive\Desktop\olist_warehouse_project\venv\Scripts\python.exe
+[0m20:28:15.630228 [info ] [MainThread]: os info: Windows-11-10.0.22621-SP0
+[0m20:28:16.361227 [info ] [MainThread]: Using profiles dir at C:\Users\Prathibha\.dbt
+[0m20:28:16.362227 [info ] [MainThread]: Using profiles.yml file at C:\Users\Prathibha\.dbt\profiles.yml
+[0m20:28:16.364229 [info ] [MainThread]: Using dbt_project.yml file at C:\Users\Prathibha\OneDrive\Desktop\olist_warehouse_project\dbt_project.yml
+[0m20:28:16.372231 [info ] [MainThread]: adapter type: duckdb
+[0m20:28:16.373230 [info ] [MainThread]: adapter version: 1.10.1
+[0m20:28:16.374229 [info ] [MainThread]: Configuration:
+[0m20:28:16.376231 [info ] [MainThread]:   profiles.yml file [[32mOK found and valid[0m]
+[0m20:28:16.377228 [info ] [MainThread]:   dbt_project.yml file [[31mERROR not found[0m]
+[0m20:28:16.378228 [info ] [MainThread]: Required dependencies:
+[0m20:28:16.379230 [debug] [MainThread]: Executing "git --help"
+[0m20:28:16.466229 [debug] [MainThread]: STDOUT: "b"usage: git [-v | --version] [-h | --help] [-C <path>] [-c <name>=<value>]\n           [--exec-path[=<path>]] [--html-path] [--man-path] [--info-path]\n           [-p | --paginate | -P | --no-pager] [--no-replace-objects] [--no-lazy-fetch]\n           [--no-optional-locks] [--no-advice] [--bare] [--git-dir=<path>]\n           [--work-tree=<path>] [--namespace=<name>] [--config-env=<name>=<envvar>]\n           <command> [<args>]\n\nThese are common Git commands used in various situations:\n\nstart a working area (see also: git help tutorial)\n   clone      Clone a repository into a new directory\n   init       Create an empty Git repository or reinitialize an existing one\n\nwork on the current change (see also: git help everyday)\n   add        Add file contents to the index\n   mv         Move or rename a file, a directory, or a symlink\n   restore    Restore working tree files\n   rm         Remove files from the working tree and from the index\n\nexamine the history and state (see also: git help revisions)\n   bisect     Use binary search to find the commit that introduced a bug\n   diff       Show changes between commits, commit and working tree, etc\n   grep       Print lines matching a pattern\n   log        Show commit logs\n   show       Show various types of objects\n   status     Show the working tree status\n\ngrow, mark and tweak your common history\n   backfill   Download missing objects in a partial clone\n   branch     List, create, or delete branches\n   commit     Record changes to the repository\n   merge      Join two or more development histories together\n   rebase     Reapply commits on top of another base tip\n   reset      Reset current HEAD to the specified state\n   switch     Switch branches\n   tag        Create, list, delete or verify tags\n\ncollaborate (see also: git help workflows)\n   fetch      Download objects and refs from another repository\n   pull       Fetch from and integrate with another repository or a local branch\n   push       Update remote refs along with associated objects\n\n'git help -a' and 'git help -g' list available subcommands and some\nconcept guides. See 'git help <command>' or 'git help <concept>'\nto read about a specific subcommand or concept.\nSee 'git help git' for an overview of the system.\n""
+[0m20:28:16.467230 [debug] [MainThread]: STDERR: "b''"
+[0m20:28:16.469231 [info ] [MainThread]:  - git [[32mOK found[0m]
+
+[0m20:28:16.471229 [info ] [MainThread]: Connection:
+[0m20:28:16.472228 [info ] [MainThread]:   database: dev
+[0m20:28:16.473229 [info ] [MainThread]:   schema: main
+[0m20:28:16.475229 [info ] [MainThread]:   path: dev.duckdb
+[0m20:28:16.476229 [info ] [MainThread]:   config_options: None
+[0m20:28:16.477230 [info ] [MainThread]:   extensions: None
+[0m20:28:16.479228 [info ] [MainThread]:   settings: {}
+[0m20:28:16.480229 [info ] [MainThread]:   external_root: .
+[0m20:28:16.481227 [info ] [MainThread]:   use_credential_provider: None
+[0m20:28:16.482228 [info ] [MainThread]:   attach: None
+[0m20:28:16.484229 [info ] [MainThread]:   filesystems: None
+[0m20:28:16.485229 [info ] [MainThread]:   remote: None
+[0m20:28:16.487228 [info ] [MainThread]:   plugins: None
+[0m20:28:16.488229 [info ] [MainThread]:   disable_transactions: False
+[0m20:28:16.490228 [info ] [MainThread]: Registered adapter: duckdb=1.10.1
+[0m20:28:17.267231 [debug] [MainThread]: Acquiring new duckdb connection 'debug'
+[0m20:28:23.341939 [debug] [MainThread]: Using duckdb connection "debug"
+[0m20:28:23.343937 [debug] [MainThread]: On debug: select 1 as id
+[0m20:28:23.345940 [debug] [MainThread]: Opening a new connection, currently in state init
+[0m20:28:23.413061 [debug] [MainThread]: SQL status: OK in 0.068 seconds
+[0m20:28:23.415067 [debug] [MainThread]: On debug: Close
+[0m20:28:23.417065 [info ] [MainThread]:   Connection test: [[32mOK connection ok[0m]
+
+[0m20:28:23.419064 [info ] [MainThread]: [31m1 check failed:[0m
+[0m20:28:23.420063 [info ] [MainThread]: Project loading failed for the following reason:
+ project path <C:\Users\Prathibha\OneDrive\Desktop\olist_warehouse_project\dbt_project.yml> not found
+
+[0m20:28:23.423211 [debug] [MainThread]: Command `dbt debug` failed at 20:28:23.422209 after 8.24 seconds
+[0m20:28:23.424208 [debug] [MainThread]: Connection 'debug' was properly closed.
+[0m20:28:23.425213 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001EB41160680>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001EB42C0C140>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001EB42CCB4A0>]}
+[0m20:28:23.427212 [debug] [MainThread]: Flushing usage events
+[0m20:28:25.556594 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m13:44:18.130528 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000019A0A532870>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000019A09EA5430>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000019A09EA5550>]}
+
+
+============================== 13:44:18.141854 | 4ee6916f-ce9c-4e7f-82eb-0130d7f0cd28 ==============================
+[0m13:44:18.141854 [info ] [MainThread]: Running with dbt=1.11.8
+[0m13:44:18.141854 [debug] [MainThread]: running dbt with arguments {'version_check': 'True', 'no_print': 'None', 'static_parser': 'True', 'target_path': 'None', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'printer_width': '80', 'write_json': 'True', 'empty': 'None', 'log_cache_events': 'False', 'introspect': 'True', 'cache_selected_only': 'False', 'fail_fast': 'False', 'debug': 'False', 'log_format': 'default', 'profiles_dir': 'C:\\Users\\Prathibha\\.dbt', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'partial_parse': 'True', 'use_colors': 'True', 'indirect_selection': 'eager', 'invocation_command': 'dbt source freshness', 'use_experimental_parser': 'False', 'log_path': 'logs'}
+[0m13:44:18.149542 [error] [MainThread]: Encountered an error:
+Runtime Error
+  No dbt_project.yml found at expected path C:\Users\Prathibha\OneDrive\Desktop\olist_warehouse_project\dbt_project.yml
+  Verify that each entry within packages.yml (and their transitive dependencies) contains a file named dbt_project.yml
+  
+[0m13:44:18.150844 [debug] [MainThread]: Command `dbt source freshness` failed at 13:44:18.150844 after 0.45 seconds
+[0m13:44:18.155858 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000019A0A532870>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000019A0A710A70>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000019A09EA55E0>]}
+[0m13:44:18.157083 [debug] [MainThread]: Flushing usage events
+[0m13:44:20.319504 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m14:04:19.762476 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000016F8DED0680>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000016F91C0E4E0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000016F91A1BCE0>]}
+
+
+============================== 14:04:19.772144 | 4e10b6f1-2f2f-4c0b-bda0-f121206f4e0f ==============================
+[0m14:04:19.772144 [info ] [MainThread]: Running with dbt=1.11.8
+[0m14:04:19.772144 [debug] [MainThread]: running dbt with arguments {'static_parser': 'True', 'no_print': 'None', 'version_check': 'True', 'target_path': 'None', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'printer_width': '80', 'write_json': 'True', 'introspect': 'True', 'log_cache_events': 'False', 'empty': 'False', 'cache_selected_only': 'False', 'fail_fast': 'False', 'debug': 'False', 'log_format': 'default', 'partial_parse': 'True', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'profiles_dir': 'C:\\Users\\Prathibha\\.dbt', 'indirect_selection': 'eager', 'invocation_command': 'dbt run', 'use_colors': 'True', 'use_experimental_parser': 'False', 'log_path': 'logs'}
+[0m14:04:19.775823 [error] [MainThread]: Encountered an error:
+Runtime Error
+  No dbt_project.yml found at expected path C:\Users\Prathibha\OneDrive\Desktop\olist_warehouse_project\dbt_project.yml
+  Verify that each entry within packages.yml (and their transitive dependencies) contains a file named dbt_project.yml
+  
+[0m14:04:19.779695 [debug] [MainThread]: Command `dbt run` failed at 14:04:19.778848 after 0.25 seconds
+[0m14:04:19.779695 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000016F8DED0680>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000016F9174CB90>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000016F91F20800>]}
+[0m14:04:19.782289 [debug] [MainThread]: Flushing usage events
+[0m14:04:21.468516 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m14:05:11.490486 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001C5A483C3E0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001C5A483F830>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001C5A483D130>]}
+
+
+============================== 14:05:11.495847 | 1e61f591-1dc6-4061-af00-c062495d3880 ==============================
+[0m14:05:11.495847 [info ] [MainThread]: Running with dbt=1.11.8
+[0m14:05:11.502241 [debug] [MainThread]: running dbt with arguments {'static_parser': 'True', 'no_print': 'None', 'version_check': 'True', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'target_path': 'None', 'printer_width': '80', 'write_json': 'True', 'empty': 'False', 'log_cache_events': 'False', 'introspect': 'True', 'cache_selected_only': 'False', 'fail_fast': 'False', 'debug': 'False', 'log_format': 'default', 'profiles_dir': 'C:\\Users\\Prathibha\\.dbt', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'partial_parse': 'True', 'indirect_selection': 'eager', 'invocation_command': 'dbt run', 'use_colors': 'True', 'use_experimental_parser': 'False', 'log_path': 'logs'}
+[0m14:05:11.505879 [error] [MainThread]: Encountered an error:
+Runtime Error
+  No dbt_project.yml found at expected path C:\Users\Prathibha\OneDrive\Desktop\olist_warehouse_project\dbt_project.yml
+  Verify that each entry within packages.yml (and their transitive dependencies) contains a file named dbt_project.yml
+  
+[0m14:05:11.508267 [debug] [MainThread]: Command `dbt run` failed at 14:05:11.508267 after 0.68 seconds
+[0m14:05:11.511112 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001C5A50A0BF0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001C5A4F1CE30>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001C5A444D820>]}
+[0m14:05:11.511112 [debug] [MainThread]: Flushing usage events
+[0m14:05:13.283771 [debug] [MainThread]: An error was encountered while trying to flush usage events
