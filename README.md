@@ -1,49 +1,273 @@
-📂 Olist E-Commerce Data Warehouse An end-to-end data engineering project that transforms raw e-commerce data from Olist (a Brazilian marketplace) into a professional analytics-ready warehouse using the Modern Data Stack.
+# 🛒 Olist E-Commerce Data Warehouse  
+### End-to-End Modern Data Engineering Project
 
-🎯 Project Overview The goal of this project was to take 100k+ rows of messy, disconnected CSV files and build a structured, automated pipeline. The final output is a business dashboard that tracks monthly revenue and key performance indicators (KPIs).
+![Python](https://img.shields.io/badge/Python-Data%20Engineering-blue?style=for-the-badge&logo=python)
+![SQL](https://img.shields.io/badge/SQL-Analytics-orange?style=for-the-badge&logo=mysql)
+![dbt](https://img.shields.io/badge/dbt-Transformation-ff694b?style=for-the-badge&logo=dbt)
+![DuckDB](https://img.shields.io/badge/DuckDB-Data%20Warehouse-yellow?style=for-the-badge)
+![Streamlit](https://img.shields.io/badge/Streamlit-Dashboard-red?style=for-the-badge&logo=streamlit)
 
-🛠️ The Tech Stack Database: DuckDB (High-performance analytical engine)
+---
 
-Transformation: dbt (data build tool) (SQL modeling and lineage)
+# 📌 Project Overview
 
-Dashboard: Streamlit (Python-based web app)
+This project demonstrates an end-to-end modern data engineering workflow using the **Olist Brazilian E-Commerce Dataset**.  
 
-Language: SQL & Python
+The objective was to transform **100k+ rows of raw and disconnected CSV files** into a scalable, analytics-ready data warehouse capable of powering business intelligence dashboards and KPI reporting.
 
-🏗️ Architecture (Medallion Pattern) I implemented a Medallion Architecture to ensure data quality at every step:
+The project follows the **Modern Data Stack** approach by integrating:
+- **DuckDB** for analytics storage
+- **dbt** for transformation and testing
+- **Streamlit** for interactive dashboarding
+- **SQL & Python** for data engineering workflows
 
-Bronze (Raw): Original Olist CSV files containing orders, payments, and products.
+---
 
-Silver (Staging): Cleaned data with proper types, renamed columns, and handled nulls (stg_orders, stg_payments).
+# 🎯 Business Goals
 
-Gold (Marts): Business-level tables.
+✔ Build a structured data warehouse from raw files  
+✔ Automate data cleaning and transformation  
+✔ Create reliable analytical models  
+✔ Implement data quality testing  
+✔ Deliver business-ready KPIs and dashboards  
 
-fct_orders: Joins staging tables into one "Source of Truth" for every order.
+---
 
-mart_monthly_revenue: Aggregated metrics for high-level reporting.
+# 🛠️ Tech Stack
 
-🧪 Data Quality & Testing Data integrity is maintained through automated dbt tests:
+| Category | Tools Used |
+|---|---|
+| Database | DuckDB |
+| Transformation | dbt (data build tool) |
+| Dashboard | Streamlit |
+| Programming | SQL, Python |
+| Data Source | Olist E-Commerce Dataset |
 
-Unique: Ensures order_id is never duplicated.
+---
 
-Not Null: Ensures critical fields are never empty.
+# 🏗️ Data Architecture (Medallion Architecture)
 
-Relationship Tests: Ensures every order item maps back to a valid order.
+The project follows the **Medallion Architecture** to improve data reliability and maintainability.
 
-🚀 How to Run the Project
+## 🥉 Bronze Layer — Raw Data
+Contains original raw CSV files from Olist:
+- Orders
+- Customers
+- Payments
+- Products
+- Order Items
 
-Setup Environment Bash python -m venv venv source venv/Scripts/activate # Windows pip install -r requirements.txt
+Raw data is ingested without modifications.
 
-Run the Data Pipeline Bash dbt run
+---
 
-Run Data Tests Bash dbt test
+## 🥈 Silver Layer — Staging & Cleaning
+Data is cleaned and standardized using dbt staging models.
 
-Launch the Dashboard Bash streamlit run app.py
+### Key Transformations:
+- Renamed columns for consistency
+- Corrected data types
+- Removed null inconsistencies
+- Standardized timestamps
+- Prepared relational joins
 
-📊 Key Insights Captured Revenue Trends: Visualizing the growth of the marketplace month-over-month.
+### Example Models:
+- `stg_orders`
+- `stg_payments`
+- `stg_customers`
 
-Operational Health: Tracking the ratio of "Delivered" vs. "Canceled" orders.
+---
 
-Order Value: Calculating the average spend per customer to identify high-value segments.
+## 🥇 Gold Layer — Business Marts
+Business-focused analytical models created for reporting and dashboarding.
 
-Author "PALLAVI G"
+### Fact Table
+### `fct_orders`
+Unified source of truth combining:
+- Orders
+- Payments
+- Products
+- Customers
+
+### Aggregated Mart
+### `mart_monthly_revenue`
+Provides:
+- Monthly revenue trends
+- KPI calculations
+- Business reporting metrics
+
+---
+
+# 🧪 Data Quality & Testing
+
+Automated dbt tests ensure high-quality and trustworthy data pipelines.
+
+## Tests Implemented
+
+### ✅ Unique Tests
+Ensures:
+- `order_id` values are never duplicated
+
+### ✅ Not Null Tests
+Ensures:
+- Critical business fields are always populated
+
+### ✅ Relationship Tests
+Validates:
+- Every order item correctly maps to a valid order
+
+---
+
+# 🚀 Project Workflow
+
+```bash
+Raw CSV Files
+      ↓
+DuckDB Warehouse
+      ↓
+dbt Staging Models
+      ↓
+dbt Fact & Mart Models
+      ↓
+Streamlit Dashboard
+```
+
+---
+
+# ⚙️ How to Run the Project
+
+## 1️⃣ Clone Repository
+
+```bash
+git clone https://github.com/yourusername/olist-ecommerce-data-warehouse.git
+cd olist-ecommerce-data-warehouse
+```
+
+---
+
+## 2️⃣ Setup Virtual Environment
+
+```bash
+python -m venv venv
+```
+
+### Windows
+```bash
+venv\Scripts\activate
+```
+
+### Mac/Linux
+```bash
+source venv/bin/activate
+```
+
+---
+
+## 3️⃣ Install Dependencies
+
+```bash
+pip install -r requirements.txt
+```
+
+---
+
+## 4️⃣ Run dbt Models
+
+```bash
+dbt run
+```
+
+---
+
+## 5️⃣ Execute Data Quality Tests
+
+```bash
+dbt test
+```
+
+---
+
+## 6️⃣ Launch Streamlit Dashboard
+
+```bash
+streamlit run app.py
+```
+
+---
+
+# 📊 Key Business Insights
+
+## 📈 Revenue Trends
+Analyzed month-over-month revenue growth patterns across the marketplace.
+
+## 🚚 Operational Performance
+Tracked:
+- Delivered orders
+- Canceled orders
+- Fulfillment efficiency
+
+## 💰 Customer Spending Analysis
+Calculated average customer order value to identify:
+- High-value customers
+- Purchasing behavior trends
+
+## 📦 Marketplace Performance
+Monitored overall business health through KPI dashboards and aggregated metrics.
+
+---
+
+# 📷 Dashboard Preview
+
+_Add dashboard screenshots here_
+
+```md
+![Dashboard](dashboard.png)
+```
+
+---
+
+# 🌟 Key Features
+
+✔ End-to-End Data Engineering Pipeline  
+✔ Medallion Architecture Implementation  
+✔ Automated dbt Testing  
+✔ Scalable Analytical Data Models  
+✔ Interactive Streamlit Dashboard  
+✔ Business KPI Monitoring  
+✔ SQL-Based Data Transformation  
+✔ Analytics-Ready Data Warehouse  
+
+---
+
+# 📁 Project Structure
+
+```bash
+olist-ecommerce-data-warehouse/
+│
+├── data/
+├── models/
+│   ├── staging/
+│   ├── marts/
+│
+├── tests/
+├── app.py
+├── requirements.txt
+├── dbt_project.yml
+└── README.md
+```
+
+---
+
+# 👩‍💻 Author
+
+## **Pallavi G**
+
+Aspiring Data Analyst & Data Engineer passionate about:
+- Data Analytics
+- Business Intelligence
+- Data Engineering
+- Dashboard Development
+- Modern Data Stack Technologies
+
+---
+⭐ If you found this project useful, feel free to star the repository!
